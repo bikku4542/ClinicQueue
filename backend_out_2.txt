@@ -1,0 +1,72 @@
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5000
+info: Hangfire.BackgroundJobServer[0]
+      Starting Hangfire Server using job storage: 'Database path: Data Source=clinic_queue.db,  prefix: hangfire'
+info: Hangfire.BackgroundJobServer[0]
+      Using the following options for Hangfire Server:
+          Worker count: 20
+          Listening queues: 'default'
+          Shutdown timeout: 00:00:15
+          Schedule polling interval: 00:00:15
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Doctor\ClinicQueue
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 successfully announced in 6.7644 ms
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'AggregatedCounter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'AggregatedCounter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Counter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Counter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Job' table...
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 all the dispatchers started
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Job' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'List' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'List' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Set' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Set' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'Hash' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'Hash' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'State' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'State' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Removing outdated records from the 'JobParameter' table...
+info: Hangfire.Storage.SQLite.ExpirationManager[0]
+      Outdated records removed from the 'JobParameter' table...
+info: Hangfire.Server.ServerWatchdog[0]
+      1 servers were removed due to timeout
+info: Hangfire.Server.ServerWatchdog[0]
+      1 servers were removed due to timeout
+warn: Hangfire.Server.BackgroundProcessingServer[0]
+      Stopping the server due to DomainUnload or ProcessExit event...
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 caught stopping signal...
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 caught stopped signal...
+warn: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 caught shutdown signal...
+warn: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 stopped non-gracefully due to ServerWatchdog, ServerJobCancellationWatcher, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler. Outstanding work on those dispatchers could be aborted, and there can be delays in background processing. This server instance will be incorrectly shown as active for a while. To avoid non-graceful shutdowns, investigate what prevents from stopping gracefully and add CancellationToken support for those methods.
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 successfully reported itself as stopped in 0.9976 ms
+info: Hangfire.Server.BackgroundServerProcess[0]
+      Server laptop-qppgo690:12760:cabd4dd1 has been stopped in total 21.1839 ms
